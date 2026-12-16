@@ -498,7 +498,7 @@ footer .meta{display:flex;justify-content:space-between;gap:20px;margin-top:52px
 
   /* ===== entrada ===== */
   var gate=$('#gate');
-  var trilha=$('#trilha'), som=$('#som'), somT=$('#som-t'), VOL=0.5, sobe=null, temSom=true;
+  var trilha=$('#trilha'), som=$('#som'), somT=$('#som-t'), VOL=0.85, sobe=null, temSom=true;
   function semAudio(){temSom=false;som.hidden=true;$('#entrar-mudo').hidden=true;$('#fone-aviso').hidden=true;}
   trilha.addEventListener('error',semAudio); if(trilha.error)semAudio();
   function marcaSom(){var on=!trilha.paused;som.setAttribute('aria-pressed',on?'true':'false');somT.textContent=on?'Som ligado':'Som';}
